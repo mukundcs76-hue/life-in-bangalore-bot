@@ -33,7 +33,7 @@ jobs:
         run: |
           git config user.name "blog-bot"
           git config user.email "blog-bot@users.noreply.github.com"
-          git add -A cards TODAY.md
+          if [ -d cards ]; then git add -A cards TODAY.md; fi
           git diff --cached --quiet || git commit -m "Card for today"
           git push
           echo "IMAGE_BASE=https://raw.githubusercontent.com/${{ github.repository }}/$(git rev-parse HEAD)" >> "$GITHUB_ENV"
