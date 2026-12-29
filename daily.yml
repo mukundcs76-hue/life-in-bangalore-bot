@@ -1,13 +1,13 @@
 name: Daily post
 on:
   schedule:
-    - cron: "37 1 * * *"   # 7:07 AM IST; the bot then waits until 7:30
+    - cron: "37 1 * * *"   # backup only; the Google timer starts the 7:30 run
   workflow_dispatch:
     inputs:
       mode:
-        description: "preview = post nothing, post = post now, retry = retry failed platforms"
+        description: "preview = post nothing, post = post now, retry = retry failed platforms, auto = the daily 7:30 run"
         type: choice
-        options: [preview, post, retry]
+        options: [preview, post, retry, auto]
         default: preview
 permissions:
   contents: write
