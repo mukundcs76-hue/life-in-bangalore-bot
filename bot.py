@@ -112,7 +112,7 @@ def excerpt(paras, limit):
     for i, para in enumerate(paras):
         if para.endswith(":") and len(para) < 40:      # closing prompts, e.g. "To grow back:"
             break
-        for j, s in enumerate(re.split(r"(?<=[.!?\u2026])[\"'\u201d\u2019]?\s+", para)):
+        for j, s in enumerate(re.split(r"(?<=[.!?\u2026])\s+|(?<=[.!?\u2026][\"'\u201d\u2019])\s+", para)):
             sep = "" if not out else ("\n\n" if j == 0 else " ")
             if len(out + sep + s) > limit:
                 if out:
