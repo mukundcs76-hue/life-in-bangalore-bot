@@ -1,23 +1,27 @@
-# The Tonic for the Soul!
+# The Clock Doctor of Gandhi Bazaar
 
-![card](cards/2026-12-27-the-tonic-for-soul.jpg)
+![card](cards/2026-12-27-the-clock-doctor-of-gandhi-bazaar.jpg)
 
 Post these two by hand: save the picture above, then copy the text.
 
 ## Whatsapp
 ```text
-*The Tonic for the Soul!*
+*The Clock Doctor of Gandhi Bazaar*
 
-On the first Monday of his retirement, Mr. Seshadri of 11th Cross, Malleswaram, woke at five, shaved, put on a pressed shirt, and realised that nobody in Bangalore was expecting him.
+Venkoba Rao repaired clocks in a shop so narrow that customers entered it sideways. Forty-one clocks hung on his walls, and no two agreed on the time.
 
-https://lifeinbangalore-msc76.blogspot.com/2026/12/the-tonic-for-soul.html
+"Which one is correct? people asked.
+
+https://lifeinbangalore-msc76.blogspot.com/2026/12/the-clock-doctor-of-gandhi-bazaar.html
 ```
 
-Pinterest link: https://lifeinbangalore-msc76.blogspot.com/2026/12/the-tonic-for-soul.html
+Pinterest link: https://lifeinbangalore-msc76.blogspot.com/2026/12/the-clock-doctor-of-gandhi-bazaar.html
 
 ## Pinterest
 ```text
-On the first Monday of his retirement, Mr. Seshadri of 11th Cross, Malleswaram, woke at five, shaved, put on a pressed shirt, and realised that nobody in Bangalore was expecting him.
+Venkoba Rao repaired clocks in a shop so narrow that customers entered it sideways. Forty-one clocks hung on his walls, and no two agreed on the time.
+
+"Which one is correct? people asked.
 
 #LifeInBangalore #ShortStories #Bangalore
 ```
@@ -27,43 +31,49 @@ The bot posts these itself, once their keys are set:
 
 ## Linkedin
 ```text
-The Tonic for the Soul!
+The Clock Doctor of Gandhi Bazaar
 
-On the first Monday of his retirement, Mr. Seshadri of 11th Cross, Malleswaram, woke at five, shaved, put on a pressed shirt, and realised that nobody in Bangalore was expecting him.
+Venkoba Rao repaired clocks in a shop so narrow that customers entered it sideways. Forty-one clocks hung on his walls, and no two agreed on the time.
 
-For thirty-four years he had been Superintendent of Records at a government office near Cubbon Park. He had complained about it every day. Now he sat on the veranda and complained that it was gone.
+"Which one is correct? people asked.
 
-By the second month he had developed an ailment.
+"They are all correct," he would say, "at one time or another."
 
-Read the full story: https://lifeinbangalore-msc76.blogspot.com/2026/12/the-tonic-for-soul.html
+It had not always been so. Once, passengers for the Mysore train had set their watches by his window. But lately things had begun to slide.
+
+Read the full story: https://lifeinbangalore-msc76.blogspot.com/2026/12/the-clock-doctor-of-gandhi-bazaar.html
 
 #LifeInBangalore #ShortStories #Bangalore
 ```
 
 ## Facebook
 ```text
-The Tonic for the Soul!
+The Clock Doctor of Gandhi Bazaar
 
-On the first Monday of his retirement, Mr. Seshadri of 11th Cross, Malleswaram, woke at five, shaved, put on a pressed shirt, and realised that nobody in Bangalore was expecting him.
+Venkoba Rao repaired clocks in a shop so narrow that customers entered it sideways. Forty-one clocks hung on his walls, and no two agreed on the time.
 
-For thirty-four years he had been Superintendent of Records at a government office near Cubbon Park. He had complained about it every day. Now he sat on the veranda and complained that it was gone.
+"Which one is correct? people asked.
 
-By the second month he had developed an ailment.
+"They are all correct," he would say, "at one time or another."
 
-Read the full story: https://lifeinbangalore-msc76.blogspot.com/2026/12/the-tonic-for-soul.html
+It had not always been so. Once, passengers for the Mysore train had set their watches by his window. But lately things had begun to slide.
+
+Read the full story: https://lifeinbangalore-msc76.blogspot.com/2026/12/the-clock-doctor-of-gandhi-bazaar.html
 
 #LifeInBangalore #ShortStories #Bangalore
 ```
 
 ## Instagram
 ```text
-The Tonic for the Soul!
+The Clock Doctor of Gandhi Bazaar
 
-On the first Monday of his retirement, Mr. Seshadri of 11th Cross, Malleswaram, woke at five, shaved, put on a pressed shirt, and realised that nobody in Bangalore was expecting him.
+Venkoba Rao repaired clocks in a shop so narrow that customers entered it sideways. Forty-one clocks hung on his walls, and no two agreed on the time.
 
-For thirty-four years he had been Superintendent of Records at a government office near Cubbon Park. He had complained about it every day. Now he sat on the veranda and complained that it was gone.
+"Which one is correct? people asked.
 
-By the second month he had developed an ailment.
+"They are all correct," he would say, "at one time or another."
+
+It had not always been so. Once, passengers for the Mysore train had set their watches by his window. But lately things had begun to slide.
 
 Read the full story on the Life in Bangalore blog. Link in bio.
 
@@ -72,9 +82,11 @@ Read the full story on the Life in Bangalore blog. Link in bio.
 
 ## X
 ```text
-The Tonic for the Soul!
+The Clock Doctor of Gandhi Bazaar
 
-On the first Monday of his retirement, Mr. Seshadri of 11th Cross, Malleswaram, woke at five, shaved, put on a pressed shirt, and realised that nobody in Bangalore was expecting him.
+Venkoba Rao repaired clocks in a shop so narrow that customers entered it sideways. Forty-one clocks hung on his walls, and no two agreed on the time.
+
+"Which one is correct? people asked.
 
 #LifeInBangalore
 ```
