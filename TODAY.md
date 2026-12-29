@@ -86,7 +86,7 @@ The Clock Doctor of Gandhi Bazaar
 
 Venkoba Rao repaired clocks in a shop so narrow that customers entered it sideways. Forty-one clocks hung on his walls, and no two agreed on the time.
 
-"Which one is correct? people asked.
+"Which one is correct?" people asked.
 
 #LifeInBangalore
 ```
