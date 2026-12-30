@@ -32,7 +32,7 @@
         },
         "facebook": {
           "status": "failed",
-          "error": "RuntimeError: publish: HTTP 403 {\"error\":{\"message\":\"(#200) This endpoint is deprecated since the required permission publish_actions is deprecated\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AvRKCiY62137lPA7pVjuWF7\"}}"
+          "error": "RuntimeError: publish: HTTP 403 {\"error\":{\"message\":\"(#200) The permission(s) pages_read_engagement,pages_manage_posts are not available. It could because either they are deprecated or need to be approved by App Review.\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"Ay9Q73_Snj8pslqkzKG-fjL\"}}"
         }
       },
       "date": "2026-12-30"
