@@ -29,6 +29,10 @@
         "linkedin": {
           "status": "posted",
           "id": "urn:li:share:7543858401227784194"
+        },
+        "facebook": {
+          "status": "failed",
+          "error": "RuntimeError: publish: HTTP 403 {\"error\":{\"message\":\"(#200) This endpoint is deprecated since the required permission publish_actions is deprecated\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AvRKCiY62137lPA7pVjuWF7\"}}"
         }
       },
       "date": "2026-12-30"
