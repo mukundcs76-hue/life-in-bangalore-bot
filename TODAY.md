@@ -1,27 +1,27 @@
-# The Clock Doctor of Gandhi Bazaar
+# Like a Video Game!
 
-![card](cards/2026-12-27-the-clock-doctor-of-gandhi-bazaar.jpg)
+![card](cards/2026-12-27-like-video-game.jpg)
 
 Post these two by hand: save the picture above, then copy the text.
 
 ## Whatsapp
 ```text
-*The Clock Doctor of Gandhi Bazaar*
+*Like a Video Game!*
 
-Venkoba Rao repaired clocks in a shop so narrow that customers entered it sideways. Forty-one clocks hung on his walls, and no two agreed on the time.
+Raghu, aged eleven, of Gandhi Bazaar, could defeat a dragon with nine heads. He could not defeat Exercise 14 of the arithmetic book.
 
-"Which one is correct? people asked.
+"Forty sums!" he told his grandfather. "Nobody can do forty sums."
 
-https://lifeinbangalore-msc76.blogspot.com/2026/12/the-clock-doctor-of-gandhi-bazaar.html
+https://lifeinbangalore-msc76.blogspot.com/2026/12/like-video-game.html
 ```
 
-Pinterest link: https://lifeinbangalore-msc76.blogspot.com/2026/12/the-clock-doctor-of-gandhi-bazaar.html
+Pinterest link: https://lifeinbangalore-msc76.blogspot.com/2026/12/like-video-game.html
 
 ## Pinterest
 ```text
-Venkoba Rao repaired clocks in a shop so narrow that customers entered it sideways. Forty-one clocks hung on his walls, and no two agreed on the time.
+Raghu, aged eleven, of Gandhi Bazaar, could defeat a dragon with nine heads. He could not defeat Exercise 14 of the arithmetic book.
 
-"Which one is correct? people asked.
+"Forty sums!" he told his grandfather. "Nobody can do forty sums."
 
 #LifeInBangalore #ShortStories #Bangalore
 ```
@@ -31,49 +31,43 @@ The bot posts these itself, once their keys are set:
 
 ## Linkedin
 ```text
-The Clock Doctor of Gandhi Bazaar
+Like a Video Game!
 
-Venkoba Rao repaired clocks in a shop so narrow that customers entered it sideways. Forty-one clocks hung on his walls, and no two agreed on the time.
+Raghu, aged eleven, of Gandhi Bazaar, could defeat a dragon with nine heads. He could not defeat Exercise 14 of the arithmetic book.
 
-"Which one is correct? people asked.
+"Forty sums!" he told his grandfather. "Nobody can do forty sums."
 
-"They are all correct," he would say, "at one time or another."
+Grandfather had troubles of his own. For six years he had been going to clear the back room, which held his late brother's trunks, three broken chairs, and every newspaper since the Emergency.
 
-It had not always been so. Once, passengers for the Mysore train had set their watches by his window. But lately things had begun to slide.
-
-Read the full story: https://lifeinbangalore-msc76.blogspot.com/2026/12/the-clock-doctor-of-gandhi-bazaar.html
+Read the full story: https://lifeinbangalore-msc76.blogspot.com/2026/12/like-video-game.html
 
 #LifeInBangalore #ShortStories #Bangalore
 ```
 
 ## Facebook
 ```text
-The Clock Doctor of Gandhi Bazaar
+Like a Video Game!
 
-Venkoba Rao repaired clocks in a shop so narrow that customers entered it sideways. Forty-one clocks hung on his walls, and no two agreed on the time.
+Raghu, aged eleven, of Gandhi Bazaar, could defeat a dragon with nine heads. He could not defeat Exercise 14 of the arithmetic book.
 
-"Which one is correct? people asked.
+"Forty sums!" he told his grandfather. "Nobody can do forty sums."
 
-"They are all correct," he would say, "at one time or another."
+Grandfather had troubles of his own. For six years he had been going to clear the back room, which held his late brother's trunks, three broken chairs, and every newspaper since the Emergency.
 
-It had not always been so. Once, passengers for the Mysore train had set their watches by his window. But lately things had begun to slide.
-
-Read the full story: https://lifeinbangalore-msc76.blogspot.com/2026/12/the-clock-doctor-of-gandhi-bazaar.html
+Read the full story: https://lifeinbangalore-msc76.blogspot.com/2026/12/like-video-game.html
 
 #LifeInBangalore #ShortStories #Bangalore
 ```
 
 ## Instagram
 ```text
-The Clock Doctor of Gandhi Bazaar
+Like a Video Game!
 
-Venkoba Rao repaired clocks in a shop so narrow that customers entered it sideways. Forty-one clocks hung on his walls, and no two agreed on the time.
+Raghu, aged eleven, of Gandhi Bazaar, could defeat a dragon with nine heads. He could not defeat Exercise 14 of the arithmetic book.
 
-"Which one is correct? people asked.
+"Forty sums!" he told his grandfather. "Nobody can do forty sums."
 
-"They are all correct," he would say, "at one time or another."
-
-It had not always been so. Once, passengers for the Mysore train had set their watches by his window. But lately things had begun to slide.
+Grandfather had troubles of his own. For six years he had been going to clear the back room, which held his late brother's trunks, three broken chairs, and every newspaper since the Emergency.
 
 Read the full story on the Life in Bangalore blog. Link in bio.
 
@@ -82,11 +76,11 @@ Read the full story on the Life in Bangalore blog. Link in bio.
 
 ## X
 ```text
-The Clock Doctor of Gandhi Bazaar
+Like a Video Game!
 
-Venkoba Rao repaired clocks in a shop so narrow that customers entered it sideways. Forty-one clocks hung on his walls, and no two agreed on the time.
+Raghu, aged eleven, of Gandhi Bazaar, could defeat a dragon with nine heads. He could not defeat Exercise 14 of the arithmetic book.
 
-"Which one is correct?" people asked.
+"Forty sums!" he told his grandfather. "Nobody can do forty sums."
 
 #LifeInBangalore
 ```
