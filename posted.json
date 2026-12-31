@@ -47,7 +47,7 @@
         },
         "facebook": {
           "status": "failed",
-          "error": "RuntimeError: publish: HTTP 401 {\"error\":{\"message\":\"Error validating access token: The session was invalidated previously using an API call.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":463,\"fbtrace_id\":\"A8RQSSxFBCWFJ9Umod92zsy\"}}"
+          "error": "RuntimeError: publish: HTTP 401 {\"error\":{\"message\":\"Error validating access token: The session was invalidated previously using an API call.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":463,\"fbtrace_id\":\"AUrIjFXbjp3qUjy18XBwPyq\"}}"
         }
       },
       "date": "2026-12-31"
