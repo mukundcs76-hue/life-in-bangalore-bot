@@ -47,7 +47,7 @@
         },
         "facebook": {
           "status": "failed",
-          "error": "RuntimeError: publish: HTTP 401 {\"error\":{\"message\":\"Error validating access token: The session was invalidated previously using an API call.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":463,\"fbtrace_id\":\"AUrIjFXbjp3qUjy18XBwPyq\"}}"
+          "error": "RuntimeError: publish: HTTP 403 {\"error\":{\"message\":\"(#200) The permission(s) publish_actions are not available. It has been deprecated. If you want to provide a way for your app users to share content to Facebook, we encourage you to use our Sharing products instead.\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"A8BPJnq9WjVGT"
         }
       },
       "date": "2026-12-31"
