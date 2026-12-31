@@ -1,27 +1,27 @@
-# Like a Video Game!
+# The Ideal Day of Mr. Anantha Murthy
 
-![card](cards/2026-12-27-like-video-game.jpg)
+![card](cards/2026-12-27-the-ideal-day-of-mr-anantha-murthy.jpg)
 
 Post these two by hand: save the picture above, then copy the text.
 
 ## Whatsapp
 ```text
-*Like a Video Game!*
+*The Ideal Day of Mr. Anantha Murthy*
 
-Raghu, aged eleven, of Gandhi Bazaar, could defeat a dragon with nine heads. He could not defeat Exercise 14 of the arithmetic book.
+Mr. Anantha Murthy, senior accountant, had been dissatisfied for eleven years, but only in a general way. It was his colleague Sheila who asked for particulars.
 
-"Forty sums!" he told his grandfather. "Nobody can do forty sums."
+"What do you want instead, sir?"
 
-https://lifeinbangalore-msc76.blogspot.com/2026/12/like-video-game.html
+https://lifeinbangalore-msc76.blogspot.com/2026/12/the-ideal-day-of-mr-anantha-murthy.html
 ```
 
-Pinterest link: https://lifeinbangalore-msc76.blogspot.com/2026/12/like-video-game.html
+Pinterest link: https://lifeinbangalore-msc76.blogspot.com/2026/12/the-ideal-day-of-mr-anantha-murthy.html
 
 ## Pinterest
 ```text
-Raghu, aged eleven, of Gandhi Bazaar, could defeat a dragon with nine heads. He could not defeat Exercise 14 of the arithmetic book.
+Mr. Anantha Murthy, senior accountant, had been dissatisfied for eleven years, but only in a general way. It was his colleague Sheila who asked for particulars.
 
-"Forty sums!" he told his grandfather. "Nobody can do forty sums."
+"What do you want instead, sir?"
 
 #LifeInBangalore #ShortStories #Bangalore
 ```
@@ -31,43 +31,49 @@ The bot posts these itself, once their keys are set:
 
 ## Linkedin
 ```text
-Like a Video Game!
+The Ideal Day of Mr. Anantha Murthy
 
-Raghu, aged eleven, of Gandhi Bazaar, could defeat a dragon with nine heads. He could not defeat Exercise 14 of the arithmetic book.
+Mr. Anantha Murthy, senior accountant, had been dissatisfied for eleven years, but only in a general way. It was his colleague Sheila who asked for particulars.
 
-"Forty sums!" he told his grandfather. "Nobody can do forty sums."
+"What do you want instead, sir?"
 
-Grandfather had troubles of his own. For six years he had been going to clear the back room, which held his late brother's trunks, three broken chairs, and every newspaper since the Emergency.
+He opened his mouth and found nothing in it. This alarmed him. He could account for every rupee in the company, but not for this.
 
-Read the full story: https://lifeinbangalore-msc76.blogspot.com/2026/12/like-video-game.html
+On Sunday he locked himself in the store room with a pen and a long sheet of ledger paper.
+
+Read the full story: https://lifeinbangalore-msc76.blogspot.com/2026/12/the-ideal-day-of-mr-anantha-murthy.html
 
 #LifeInBangalore #ShortStories #Bangalore
 ```
 
 ## Facebook
 ```text
-Like a Video Game!
+The Ideal Day of Mr. Anantha Murthy
 
-Raghu, aged eleven, of Gandhi Bazaar, could defeat a dragon with nine heads. He could not defeat Exercise 14 of the arithmetic book.
+Mr. Anantha Murthy, senior accountant, had been dissatisfied for eleven years, but only in a general way. It was his colleague Sheila who asked for particulars.
 
-"Forty sums!" he told his grandfather. "Nobody can do forty sums."
+"What do you want instead, sir?"
 
-Grandfather had troubles of his own. For six years he had been going to clear the back room, which held his late brother's trunks, three broken chairs, and every newspaper since the Emergency.
+He opened his mouth and found nothing in it. This alarmed him. He could account for every rupee in the company, but not for this.
 
-Read the full story: https://lifeinbangalore-msc76.blogspot.com/2026/12/like-video-game.html
+On Sunday he locked himself in the store room with a pen and a long sheet of ledger paper.
+
+Read the full story: https://lifeinbangalore-msc76.blogspot.com/2026/12/the-ideal-day-of-mr-anantha-murthy.html
 
 #LifeInBangalore #ShortStories #Bangalore
 ```
 
 ## Instagram
 ```text
-Like a Video Game!
+The Ideal Day of Mr. Anantha Murthy
 
-Raghu, aged eleven, of Gandhi Bazaar, could defeat a dragon with nine heads. He could not defeat Exercise 14 of the arithmetic book.
+Mr. Anantha Murthy, senior accountant, had been dissatisfied for eleven years, but only in a general way. It was his colleague Sheila who asked for particulars.
 
-"Forty sums!" he told his grandfather. "Nobody can do forty sums."
+"What do you want instead, sir?"
 
-Grandfather had troubles of his own. For six years he had been going to clear the back room, which held his late brother's trunks, three broken chairs, and every newspaper since the Emergency.
+He opened his mouth and found nothing in it. This alarmed him. He could account for every rupee in the company, but not for this.
+
+On Sunday he locked himself in the store room with a pen and a long sheet of ledger paper.
 
 Read the full story on the Life in Bangalore blog. Link in bio.
 
@@ -76,11 +82,11 @@ Read the full story on the Life in Bangalore blog. Link in bio.
 
 ## X
 ```text
-Like a Video Game!
+The Ideal Day of Mr. Anantha Murthy
 
-Raghu, aged eleven, of Gandhi Bazaar, could defeat a dragon with nine heads. He could not defeat Exercise 14 of the arithmetic book.
+Mr. Anantha Murthy, senior accountant, had been dissatisfied for eleven years, but only in a general way. It was his colleague Sheila who asked for particulars.
 
-"Forty sums!" he told his grandfather. "Nobody can do forty sums."
+"What do you want instead, sir?"
 
 #LifeInBangalore
 ```
