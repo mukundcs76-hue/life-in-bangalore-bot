@@ -1,27 +1,23 @@
-# The Ideal Day of Mr. Anantha Murthy
+# The Water Pot on 6th Cross
 
-![card](cards/2026-12-27-the-ideal-day-of-mr-anantha-murthy.jpg)
+![card](cards/2026-12-27-the-water-pot-on-6th-cross.jpg)
 
 Post these two by hand: save the picture above, then copy the text.
 
 ## Whatsapp
 ```text
-*The Ideal Day of Mr. Anantha Murthy*
+*The Water Pot on 6th Cross*
 
-Mr. Anantha Murthy, senior accountant, had been dissatisfied for eleven years, but only in a general way. It was his colleague Sheila who asked for particulars.
+One April, when even the crows of Basavanagudi had stopped arguing, Mr. Chandrasekhar, retired postmaster, placed an earthen pot of water outside his gate, with a steel tumbler on a chain.
 
-"What do you want instead, sir?"
-
-https://lifeinbangalore-msc76.blogspot.com/2026/12/the-ideal-day-of-mr-anantha-murthy.html
+https://lifeinbangalore-msc76.blogspot.com/2026/12/the-water-pot-on-6th-cross.html
 ```
 
-Pinterest link: https://lifeinbangalore-msc76.blogspot.com/2026/12/the-ideal-day-of-mr-anantha-murthy.html
+Pinterest link: https://lifeinbangalore-msc76.blogspot.com/2026/12/the-water-pot-on-6th-cross.html
 
 ## Pinterest
 ```text
-Mr. Anantha Murthy, senior accountant, had been dissatisfied for eleven years, but only in a general way. It was his colleague Sheila who asked for particulars.
-
-"What do you want instead, sir?"
+One April, when even the crows of Basavanagudi had stopped arguing, Mr. Chandrasekhar, retired postmaster, placed an earthen pot of water outside his gate, with a steel tumbler on a chain.
 
 #LifeInBangalore #ShortStories #Bangalore
 ```
@@ -31,49 +27,43 @@ The bot posts these itself, once their keys are set:
 
 ## Linkedin
 ```text
-The Ideal Day of Mr. Anantha Murthy
+The Water Pot on 6th Cross
 
-Mr. Anantha Murthy, senior accountant, had been dissatisfied for eleven years, but only in a general way. It was his colleague Sheila who asked for particulars.
+One April, when even the crows of Basavanagudi had stopped arguing, Mr. Chandrasekhar, retired postmaster, placed an earthen pot of water outside his gate, with a steel tumbler on a chain.
 
-"What do you want instead, sir?"
+By noon a coconut seller had drunk from it, then two schoolboys, then an auto driver who poured the second tumbler over his own head. Chandrasekhar watched from behind the curtain, delighted.
 
-He opened his mouth and found nothing in it. This alarmed him. He could account for every rupee in the company, but not for this.
+By the third day he had noticed something.
 
-On Sunday he locked himself in the store room with a pen and a long sheet of ledger paper.
-
-Read the full story: https://lifeinbangalore-msc76.blogspot.com/2026/12/the-ideal-day-of-mr-anantha-murthy.html
+Read the full story: https://lifeinbangalore-msc76.blogspot.com/2026/12/the-water-pot-on-6th-cross.html
 
 #LifeInBangalore #ShortStories #Bangalore
 ```
 
 ## Facebook
 ```text
-The Ideal Day of Mr. Anantha Murthy
+The Water Pot on 6th Cross
 
-Mr. Anantha Murthy, senior accountant, had been dissatisfied for eleven years, but only in a general way. It was his colleague Sheila who asked for particulars.
+One April, when even the crows of Basavanagudi had stopped arguing, Mr. Chandrasekhar, retired postmaster, placed an earthen pot of water outside his gate, with a steel tumbler on a chain.
 
-"What do you want instead, sir?"
+By noon a coconut seller had drunk from it, then two schoolboys, then an auto driver who poured the second tumbler over his own head. Chandrasekhar watched from behind the curtain, delighted.
 
-He opened his mouth and found nothing in it. This alarmed him. He could account for every rupee in the company, but not for this.
+By the third day he had noticed something.
 
-On Sunday he locked himself in the store room with a pen and a long sheet of ledger paper.
-
-Read the full story: https://lifeinbangalore-msc76.blogspot.com/2026/12/the-ideal-day-of-mr-anantha-murthy.html
+Read the full story: https://lifeinbangalore-msc76.blogspot.com/2026/12/the-water-pot-on-6th-cross.html
 
 #LifeInBangalore #ShortStories #Bangalore
 ```
 
 ## Instagram
 ```text
-The Ideal Day of Mr. Anantha Murthy
+The Water Pot on 6th Cross
 
-Mr. Anantha Murthy, senior accountant, had been dissatisfied for eleven years, but only in a general way. It was his colleague Sheila who asked for particulars.
+One April, when even the crows of Basavanagudi had stopped arguing, Mr. Chandrasekhar, retired postmaster, placed an earthen pot of water outside his gate, with a steel tumbler on a chain.
 
-"What do you want instead, sir?"
+By noon a coconut seller had drunk from it, then two schoolboys, then an auto driver who poured the second tumbler over his own head. Chandrasekhar watched from behind the curtain, delighted.
 
-He opened his mouth and found nothing in it. This alarmed him. He could account for every rupee in the company, but not for this.
-
-On Sunday he locked himself in the store room with a pen and a long sheet of ledger paper.
+By the third day he had noticed something.
 
 Read the full story on the Life in Bangalore blog. Link in bio.
 
@@ -82,11 +72,9 @@ Read the full story on the Life in Bangalore blog. Link in bio.
 
 ## X
 ```text
-The Ideal Day of Mr. Anantha Murthy
+The Water Pot on 6th Cross
 
-Mr. Anantha Murthy, senior accountant, had been dissatisfied for eleven years, but only in a general way. It was his colleague Sheila who asked for particulars.
-
-"What do you want instead, sir?"
+One April, when even the crows of Basavanagudi had stopped arguing, Mr. Chandrasekhar, retired postmaster, placed an earthen pot of water outside his gate, with a steel tumbler on a chain.
 
 #LifeInBangalore
 ```
