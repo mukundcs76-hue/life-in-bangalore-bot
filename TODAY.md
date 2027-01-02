@@ -1,23 +1,27 @@
-# The Water Pot on 6th Cross
+# Honest Coffee!
 
-![card](cards/2026-12-27-the-water-pot-on-6th-cross.jpg)
+![card](cards/2026-12-27-honest-coffee.jpg)
 
 Post these two by hand: save the picture above, then copy the text.
 
 ## Whatsapp
 ```text
-*The Water Pot on 6th Cross*
+*Honest Coffee!*
 
-One April, when even the crows of Basavanagudi had stopped arguing, Mr. Chandrasekhar, retired postmaster, placed an earthen pot of water outside his gate, with a steel tumbler on a chain.
+There were two coffee merchants on DVG Road, directly opposite each other.
 
-https://lifeinbangalore-msc76.blogspot.com/2026/12/the-water-pot-on-6th-cross.html
+The first was Mr. Puttaswamy, whose signboard read HONEST COFFEE WORKS. Below it was a smaller board: No Cheating.
+
+https://lifeinbangalore-msc76.blogspot.com/2026/12/honest-coffee.html
 ```
 
-Pinterest link: https://lifeinbangalore-msc76.blogspot.com/2026/12/the-water-pot-on-6th-cross.html
+Pinterest link: https://lifeinbangalore-msc76.blogspot.com/2026/12/honest-coffee.html
 
 ## Pinterest
 ```text
-One April, when even the crows of Basavanagudi had stopped arguing, Mr. Chandrasekhar, retired postmaster, placed an earthen pot of water outside his gate, with a steel tumbler on a chain.
+There were two coffee merchants on DVG Road, directly opposite each other.
+
+The first was Mr. Puttaswamy, whose signboard read HONEST COFFEE WORKS. Below it was a smaller board: No Cheating.
 
 #LifeInBangalore #ShortStories #Bangalore
 ```
@@ -27,43 +31,43 @@ The bot posts these itself, once their keys are set:
 
 ## Linkedin
 ```text
-The Water Pot on 6th Cross
+Honest Coffee!
 
-One April, when even the crows of Basavanagudi had stopped arguing, Mr. Chandrasekhar, retired postmaster, placed an earthen pot of water outside his gate, with a steel tumbler on a chain.
+There were two coffee merchants on DVG Road, directly opposite each other.
 
-By noon a coconut seller had drunk from it, then two schoolboys, then an auto driver who poured the second tumbler over his own head. Chandrasekhar watched from behind the curtain, delighted.
+The first was Mr. Puttaswamy, whose signboard read HONEST COFFEE WORKS. Below it was a smaller board: No Cheating. Inside, above the cash box, hung a third: We Are Fair To All.
 
-By the third day he had noticed something.
+"I will be frank with you," he told each customer, placing a hand on his heart. "I am going to deal with you in a completely straightforward manner."
 
-Read the full story: https://lifeinbangalore-msc76.blogspot.com/2026/12/the-water-pot-on-6th-cross.html
+Read the full story: https://lifeinbangalore-msc76.blogspot.com/2026/12/honest-coffee.html
 
 #LifeInBangalore #ShortStories #Bangalore
 ```
 
 ## Facebook
 ```text
-The Water Pot on 6th Cross
+Honest Coffee!
 
-One April, when even the crows of Basavanagudi had stopped arguing, Mr. Chandrasekhar, retired postmaster, placed an earthen pot of water outside his gate, with a steel tumbler on a chain.
+There were two coffee merchants on DVG Road, directly opposite each other.
 
-By noon a coconut seller had drunk from it, then two schoolboys, then an auto driver who poured the second tumbler over his own head. Chandrasekhar watched from behind the curtain, delighted.
+The first was Mr. Puttaswamy, whose signboard read HONEST COFFEE WORKS. Below it was a smaller board: No Cheating. Inside, above the cash box, hung a third: We Are Fair To All.
 
-By the third day he had noticed something.
+"I will be frank with you," he told each customer, placing a hand on his heart. "I am going to deal with you in a completely straightforward manner."
 
-Read the full story: https://lifeinbangalore-msc76.blogspot.com/2026/12/the-water-pot-on-6th-cross.html
+Read the full story: https://lifeinbangalore-msc76.blogspot.com/2026/12/honest-coffee.html
 
 #LifeInBangalore #ShortStories #Bangalore
 ```
 
 ## Instagram
 ```text
-The Water Pot on 6th Cross
+Honest Coffee!
 
-One April, when even the crows of Basavanagudi had stopped arguing, Mr. Chandrasekhar, retired postmaster, placed an earthen pot of water outside his gate, with a steel tumbler on a chain.
+There were two coffee merchants on DVG Road, directly opposite each other.
 
-By noon a coconut seller had drunk from it, then two schoolboys, then an auto driver who poured the second tumbler over his own head. Chandrasekhar watched from behind the curtain, delighted.
+The first was Mr. Puttaswamy, whose signboard read HONEST COFFEE WORKS. Below it was a smaller board: No Cheating. Inside, above the cash box, hung a third: We Are Fair To All.
 
-By the third day he had noticed something.
+"I will be frank with you," he told each customer, placing a hand on his heart. "I am going to deal with you in a completely straightforward manner."
 
 Read the full story on the Life in Bangalore blog. Link in bio.
 
@@ -72,9 +76,11 @@ Read the full story on the Life in Bangalore blog. Link in bio.
 
 ## X
 ```text
-The Water Pot on 6th Cross
+Honest Coffee!
 
-One April, when even the crows of Basavanagudi had stopped arguing, Mr. Chandrasekhar, retired postmaster, placed an earthen pot of water outside his gate, with a steel tumbler on a chain.
+There were two coffee merchants on DVG Road, directly opposite each other.
+
+The first was Mr. Puttaswamy, whose signboard read HONEST COFFEE WORKS. Below it was a smaller board: No Cheating.
 
 #LifeInBangalore
 ```
